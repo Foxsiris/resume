@@ -1,70 +1,78 @@
-# Getting Started with Create React App
+# My Resume - Personal Portfolio
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Интерактивное портфолио-резюме с 3D компонентами, созданное с использованием React и Three.js.
 
-## Available Scripts
+## 🚀 Особенности
 
-In the project directory, you can run:
+- **3D Сцена**: Интерактивная 3D сцена с космическими объектами
+- **Современный дизайн**: Красивый и отзывчивый интерфейс
+- **Компонентная архитектура**: Модульная структура React компонентов
+- **Анимации**: Плавные анимации и переходы
 
-### `npm start`
+## 🛠️ Технологии
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+- React.js
+- Three.js (для 3D графики)
+- CSS3
+- JavaScript ES6+
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## 📁 Структура проекта
 
-### `npm test`
+```
+src/
+├── components/
+│   ├── 3d/           # 3D компоненты (астероиды, космические корабли и т.д.)
+│   ├── about/        # Секция "Обо мне"
+│   ├── contact/      # Контактная информация
+│   ├── experience/   # Опыт работы
+│   ├── footer/       # Подвал сайта
+│   ├── header/       # Заголовок
+│   ├── hero/         # Главная секция
+│   └── skills/       # Навыки
+├── styles/           # Глобальные стили
+└── utils/            # Утилиты
+```
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+## 🚀 Установка и запуск
 
-### `npm run build`
+1. Клонируйте репозиторий:
+```bash
+git clone https://github.com/your-username/myresume.git
+cd myresume
+```
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+2. Установите зависимости:
+```bash
+npm install
+```
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+3. Запустите проект в режиме разработки:
+```bash
+npm start
+```
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+Откройте [http://localhost:3000](http://localhost:3000) для просмотра в браузере.
 
-### `npm run eject`
+## 📦 Сборка для продакшена
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+npm run build
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+## 🤝 Вклад в проект
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+1. Форкните репозиторий
+2. Создайте ветку для новой функции (`git checkout -b feature/amazing-feature`)
+3. Зафиксируйте изменения (`git commit -m 'Add some amazing feature'`)
+4. Отправьте в ветку (`git push origin feature/amazing-feature`)
+5. Откройте Pull Request
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+## 📄 Лицензия
 
-## Learn More
+Этот проект распространяется под лицензией MIT. См. файл `LICENSE` для получения дополнительной информации.
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+## 📞 Контакты
 
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- Email: your-email@example.com
+- LinkedIn: [Ваш LinkedIn]
+- GitHub: [Ваш GitHub]
